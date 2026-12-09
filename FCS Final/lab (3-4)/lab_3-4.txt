@@ -1,0 +1,18 @@
+Experiment No. 2 (Lab 3-4) — Fundamentals of Computer Science (26CSE0107)
+====================================================================
+
+Title:
+Basic Commands of Linux OS: Navigation (ls, cd), File manipulation (cp, mv, rm), and Viewing (cat, less), whereis, whatis and their options
+
+Course Outcome (CO): CO4
+
+Aim:
+To execute basic Linux commands for directory navigation (ls, cd), file manipulation (cp, mv, rm), file viewing (cat, less), and command lookup (whereis, whatis) with their options.
+
+What This Lab Does:
+This lab demonstrates navigating directories with pwd/cd/ls, creating/copying/renaming/removing files with cp/mv/rm, inspecting file contents with cat and less, and finding binary/manual locations with whereis and whatis.
+
+Files in This Folder:
+- labplan_3-4.pdf : Formatted lab report & reference sheet
+- lab_3-4.sh : Shell script executing the lab commands (run with: bash lab_3-4.sh)
+- lab_3-4.txt : Plain-text summary of the aim, workflow, and files

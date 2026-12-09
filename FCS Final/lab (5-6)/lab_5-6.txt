@@ -1,0 +1,18 @@
+Experiment No. 3 (Lab 5-6) — Fundamentals of Computer Science (26CSE0107)
+====================================================================
+
+Title:
+Execute Directory-oriented commands: cd, pwd, mkdir, rmdir and their options
+
+Course Outcome (CO): CO4
+
+Aim:
+To execute directory-oriented Linux commands (pwd, cd, mkdir, and rmdir) and analyze their options for logical/physical path resolution, recursive directory creation, permission assignment, and safe removal.
+
+What This Lab Does:
+This lab exercises logical and physical working directory resolution (pwd -L/-P), nested directory creation with permissions (mkdir -pv -m 755), directory navigation (cd), and recursive empty directory cleanup (rmdir -pv).
+
+Files in This Folder:
+- labplan_5-6.pdf : Formatted lab report & reference sheet
+- lab_5-6.sh : Shell script executing the lab commands (run with: bash lab_5-6.sh)
+- lab_5-6.txt : Plain-text summary of the aim, workflow, and files

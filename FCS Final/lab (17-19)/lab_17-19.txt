@@ -1,0 +1,18 @@
+Experiment No. 8 (Lab 17-19) — Fundamentals of Computer Science (26CSE0107)
+====================================================================
+
+Title:
+To learn and execute basic Linux command-line operations for file management, directory navigation, file viewing, and obtaining command help through the terminal.
+
+Course Outcome (CO): CO4
+
+Aim:
+To execute Linux terminal commands for file management, directory navigation, file viewing (cat, head, tail, less), and obtaining command documentation (man, whatis, --help).
+
+What This Lab Does:
+This lab combines directory traversal, file creation (touch), copying/archiving (cp, mv), viewing files (cat, head, tail), and querying built-in help (whatis, --help) in the Linux CLI.
+
+Files in This Folder:
+- labplan_17-19.pdf : Formatted lab report & reference sheet
+- lab_17-19.sh : Shell script executing the lab commands (run with: bash lab_17-19.sh)
+- lab_17-19.txt : Plain-text summary of the aim, workflow, and files

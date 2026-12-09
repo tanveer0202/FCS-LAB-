@@ -1,0 +1,18 @@
+Experiment No. 7 (Lab 14-16) — Fundamentals of Computer Science (26CSE0107)
+====================================================================
+
+Title:
+To understand the basic concepts of version control and perform fundamental Git operations such as repository creation, staging, committing, and viewing commit history.
+
+Course Outcome (CO): CO5
+
+Aim:
+To configure Git and perform fundamental local version control operations: repository initialization, staging, committing, inspecting file diffs, and viewing commit history.
+
+What This Lab Does:
+This lab initializes a local Git repository, stages and commits initial files, modifies tracked content, inspects line-level diffs via git diff, and logs commit history via git log --oneline.
+
+Files in This Folder:
+- labplan_14-16.pdf : Formatted lab report & reference sheet
+- lab_14-16.sh : Shell script executing the lab commands (run with: bash lab_14-16.sh)
+- lab_14-16.txt : Plain-text summary of the aim, workflow, and files

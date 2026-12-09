@@ -1,0 +1,18 @@
+Experiment No. 9 (Lab 20-21) — Fundamentals of Computer Science (26CSE0107)
+====================================================================
+
+Title:
+To create and manage a GitHub repository and synchronize local and remote repositories using basic Git commands.
+
+Course Outcome (CO): CO5
+
+Aim:
+To create a remote repository on GitHub and synchronize local and remote repositories using git remote, git push, git clone, and git pull.
+
+What This Lab Does:
+This lab demonstrates connecting a local Git repository to a GitHub remote (git remote add origin), pushing commits (git push), cloning into a secondary working directory (git clone), and pulling remote updates back (git pull).
+
+Files in This Folder:
+- labplan_20-21.pdf : Formatted lab report & reference sheet
+- lab_20-21.sh : Shell script executing the lab commands (run with: bash lab_20-21.sh)
+- lab_20-21.txt : Plain-text summary of the aim, workflow, and files

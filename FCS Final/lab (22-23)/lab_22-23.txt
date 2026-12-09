@@ -1,0 +1,18 @@
+Experiment No. 10 (Lab 22-23) — Fundamentals of Computer Science (26CSE0107)
+====================================================================
+
+Title:
+To understand the basic concepts of cloud computing, including cloud service models (IaaS, PaaS, SaaS) and deployment models through hands-on activities.
+
+Course Outcome (CO): CO5
+
+Aim:
+To study cloud computing service models (IaaS, PaaS, SaaS) and deployment models (Public, Private, Hybrid, Community) and perform hands-on cloud activities.
+
+What This Lab Does:
+This lab verifies cloud environment execution (Google Cloud Shell / Linux VM workspace) and summarizes IaaS, PaaS, SaaS service models and Public, Private, Hybrid, and Community deployment models.
+
+Files in This Folder:
+- labplan_22-23.pdf : Formatted lab report & reference sheet
+- lab_22-23.sh : Shell script executing the lab commands (run with: bash lab_22-23.sh)
+- lab_22-23.txt : Plain-text summary of the aim, workflow, and files

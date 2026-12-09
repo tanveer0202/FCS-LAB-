@@ -1,0 +1,18 @@
+Experiment No. 11 (Lab 24-25) — Fundamentals of Computer Science (26CSE0107)
+====================================================================
+
+Title:
+To create and configure a cloud-based virtual machine and perform basic Linux operations on the virtual machine.
+
+Course Outcome (CO): CO4, CO5
+
+Aim:
+To create and configure a cloud-based Ubuntu Linux virtual machine on Google Cloud and execute basic Linux filesystem, user, memory, storage, and kernel commands.
+
+What This Lab Does:
+This lab inspects a cloud Linux virtual machine's working directory, filesystem layout, active user, RAM/swap capacity (free -h), disk utilization (df -h), and kernel version (uname -a).
+
+Files in This Folder:
+- labplan_24-25.pdf : Formatted lab report & reference sheet
+- lab_24-25.sh : Shell script executing the lab commands (run with: bash lab_24-25.sh)
+- lab_24-25.txt : Plain-text summary of the aim, workflow, and files

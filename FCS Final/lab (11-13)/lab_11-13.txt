@@ -1,0 +1,18 @@
+Experiment No. 6 (Lab 11-13) — Fundamentals of Computer Science (26CSE0107)
+====================================================================
+
+Title:
+Implement Linux memory management commands: Overview, free, vmstat, Memory Allocation System Calls (malloc, sbrk). Analyse how memory is allocated and utilized by running processes.
+
+Course Outcome (CO): CO2, CO4
+
+Aim:
+To analyze Linux memory usage with free and vmstat, and demonstrate heap expansion, malloc() thresholds (brk vs. mmap), demand paging, and page address translation using C system calls.
+
+What This Lab Does:
+This lab checks system memory via free -h and vmstat, then builds and runs four C programs (sbrk_demo.c, malloc_threshold.c, demand_paging.c, paging_demo.c) to inspect heap program break changes, mmap thresholds, lazy demand paging, and page offsets.
+
+Files in This Folder:
+- labplan_11-13.pdf : Formatted lab report & reference sheet
+- lab_11-13.sh : Shell script executing the lab commands (run with: bash lab_11-13.sh)
+- lab_11-13.txt : Plain-text summary of the aim, workflow, and files

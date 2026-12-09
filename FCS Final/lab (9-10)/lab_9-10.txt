@@ -1,0 +1,18 @@
+Experiment No. 5 (Lab 9-10) — Fundamentals of Computer Science (26CSE0107)
+====================================================================
+
+Title:
+Write programs to create and manage processes using system calls such as fork(), exec(), and wait(). Study parent-child relationships and process lifecycle behaviour in Linux.
+
+Course Outcome (CO): CO4
+
+Aim:
+To write, compile, and execute C programs using fork(), exec(), and wait() system calls in Linux and study parent-child process relationships and lifecycle behavior.
+
+What This Lab Does:
+This lab creates and compiles three C programs (fork_demo.c, exec_demo.c, wait_demo.c) to demonstrate process creation via fork(), process image replacement via execlp(), and parent-child synchronization via wait().
+
+Files in This Folder:
+- labplan_9-10.pdf : Formatted lab report & reference sheet
+- lab_9-10.sh : Shell script executing the lab commands (run with: bash lab_9-10.sh)
+- lab_9-10.txt : Plain-text summary of the aim, workflow, and files

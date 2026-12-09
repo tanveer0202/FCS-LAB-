@@ -1,0 +1,18 @@
+Experiment No. 1 (Lab 1-2) — Fundamentals of Computer Science (26CSE0107)
+====================================================================
+
+Title:
+Installation: Configuration & Customisations of Linux; Introduction to GCC compiler: Basics of GCC, Compilation of program, Execution of program; Time stamping, Automating the execution using Makefile
+
+Course Outcome (CO): CO4
+
+Aim:
+To install and configure Ubuntu Linux in Oracle VM VirtualBox, install and verify the GCC compiler, compile and execute C programs through the four compilation stages, inspect and update file timestamps, and automate multi-file C compilation using a Makefile.
+
+What This Lab Does:
+This lab covers setting up Ubuntu Linux in VirtualBox, checking GCC compiler installation, creating a C file, modifying access/modification timestamps with touch and inspecting them with stat, and automating multi-file C compilation via a Makefile.
+
+Files in This Folder:
+- labplan_1-2.pdf : Formatted lab report & reference sheet
+- lab_1-2.sh : Shell script executing the lab commands (run with: bash lab_1-2.sh)
+- lab_1-2.txt : Plain-text summary of the aim, workflow, and files

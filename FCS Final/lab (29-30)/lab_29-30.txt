@@ -1,0 +1,18 @@
+Experiment No. 13 (Lab 29-30) — Fundamentals of Computer Science (26CSE0107)
+====================================================================
+
+Title:
+To analyze computer system performance by monitoring CPU utilization, memory usage, disk activity, and running processes using Linux system monitoring commands such as top, htop, vmstat, iostat, and free.
+
+Course Outcome (CO): CO2, CO4
+
+Aim:
+To analyze Linux system performance by monitoring CPU utilization, memory usage, disk I/O activity, and running processes using top, htop, vmstat, iostat, and free.
+
+What This Lab Does:
+This lab captures system performance telemetry across running processes and CPU load (top), virtual memory/paging (vmstat), block device disk I/O (iostat), and physical RAM/swap usage (free -h).
+
+Files in This Folder:
+- labplan_29-30.pdf : Formatted lab report & reference sheet
+- lab_29-30.sh : Shell script executing the lab commands (run with: bash lab_29-30.sh)
+- lab_29-30.txt : Plain-text summary of the aim, workflow, and files

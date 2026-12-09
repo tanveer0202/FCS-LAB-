@@ -1,0 +1,18 @@
+Experiment No. 4 (Lab 7-8) — Fundamentals of Computer Science (26CSE0107)
+====================================================================
+
+Title:
+Execute the basic and user status commands like: su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear and their options
+
+Course Outcome (CO): CO4
+
+Aim:
+To execute Linux user identity, privilege escalation, system information, documentation, and terminal control commands (su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear) and their options.
+
+What This Lab Does:
+This lab runs Linux user session, kernel telemetry, memory status, date/calendar, and documentation utilities including whoami, id, tty, who, uname, uptime, hostname, date, cal, free, and help.
+
+Files in This Folder:
+- labplan_7-8.pdf : Formatted lab report & reference sheet
+- lab_7-8.sh : Shell script executing the lab commands (run with: bash lab_7-8.sh)
+- lab_7-8.txt : Plain-text summary of the aim, workflow, and files

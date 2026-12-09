@@ -1,0 +1,18 @@
+Experiment No. 12 (Lab 26-28) — Fundamentals of Computer Science (26CSE0107)
+====================================================================
+
+Title:
+To understand the concept of virtualization by creating and using a virtual machine in a virtualization environment.
+
+Course Outcome (CO): CO5
+
+Aim:
+To understand hardware virtualization by creating and running an Ubuntu Linux virtual machine in Oracle VM VirtualBox and executing Linux commands inside the guest OS.
+
+What This Lab Does:
+This lab verifies guest operating system release details (lsb_release -a), kernel build (uname -a), memory allocation (free -h), and directory/file creation inside a virtualized Ubuntu environment.
+
+Files in This Folder:
+- labplan_26-28.pdf : Formatted lab report & reference sheet
+- lab_26-28.sh : Shell script executing the lab commands (run with: bash lab_26-28.sh)
+- lab_26-28.txt : Plain-text summary of the aim, workflow, and files
